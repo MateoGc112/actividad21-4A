@@ -1,0 +1,72 @@
+# ---------- Información del sitio ----------
+site_name: actividad21-4A
+site_description: Documentación de la Actividad 21 (ejercicios 1B, 2B, 3B y 4B)
+site_author: Mateo Gutierrez
+site_url: https://MateoGc112.github.io/actividad21-4A/
+repo_url: https://github.com/MateoGc112/actividad21-4A
+repo_name: MateoGc112/actividad21-4A
+copyright: Actividad 21 · Implantación de Aplicaciones Web
+
+# ---------- Ubicación de archivos ----------
+docs_dir: docs     # Archivos Markdown de origen
+site_dir: site     # Carpeta donde se genera el sitio estático
+
+# ---------- Tema ----------
+theme:
+  name: material
+  language: es
+  icon:
+    logo: material/book-open-page-variant
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+# ---------- Menú ----------
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B: 1B/index.md
+  - Ejercicio 2B: 2B/index.md
+  - Ejercicio 3B: 3B/index.md
+  - Ejercicio 4B: 4B/index.md
+  - Acerca de: acerca.md
+
+# ---------- Plugins ----------
+plugins:
+  - search:
+      lang: es
+
+# ---------- Extensiones de Markdown ----------
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
