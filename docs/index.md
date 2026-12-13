@@ -13,7 +13,7 @@ en distintos servicios de hosting.
 | [Ejercicio 1B](1B/index.md) | Publicación del blog Jekyll *Apuntes de IAW* en un bucket de **Amazon S3** con alojamiento web estático |
 | [Ejercicio 2B](2B/index.md) | Despliegue continuo (CI/CD) del blog Lagrange en **AWS Amplify** conectado a GitHub |
 | [Ejercicio 3B](3B/index.md) | Publicación del sitio Jekyll en **AWS Amplify sin Git**, subiendo un ZIP (consola y AWS CLI) |
-| [Ejercicio 4B](4B/index.md) | *Descripción breve del ejercicio 4B* |
+| [Ejercicio 4B](4B/index.md) | Documentación MkDocs en un bucket **S3**, servida por **Amplify** (y CloudFront, no permitido en el laboratorio) |
 
 ## Comparativa de los despliegues
 
